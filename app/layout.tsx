@@ -8,9 +8,21 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body style={{ margin: 0, fontFamily: "system-ui, sans-serif" }}>
+      <body
+        style={{
+          margin: 0,
+          fontFamily: "'Inter', system-ui, -apple-system, sans-serif",
+          display: "flex",
+          flexDirection: "column",
+          minHeight: "100vh",
+          backgroundColor: "#f8fafc",
+          color: "#0f172a",
+        }}
+      >
         <Header />
-        <main>{children}</main>
+        <main style={{ flex: 1, display: "flex", flexDirection: "column" }}>
+          {children}
+        </main>
         <Footer />
       </body>
     </html>
